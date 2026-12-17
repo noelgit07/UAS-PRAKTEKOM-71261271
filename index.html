@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio UAS Praktikum Tekkom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Bagian 1: Profil -->
+        <div class="card">
+            <h1>Portofolio UAS</h1>
+            <table class="profil-table">
+                <tr>
+                    <td class="foto-cell">
+                        <img src="D:\uas-tekkom-71261271\output.png" alt="Foto Profil" class="foto-profil">
+                    </td>
+                    <td class="info-cell">
+                        <p><strong>Nama:</strong> Imanuel Altrayanza Pattinasarany</p>
+                        <p><strong>NIM:</strong> 71261271</p>
+                        <p>Halo nama saya Noel. Saya maba UKDW angkatan 2026, prodi saya informatika, saat saya menulis ini saya sedang UAS PrakTekKom</p>
+                        <p><strong>Saya mahasiswa Pak Dida dan saya senang bahwa Dosenku adalah Beliau</strong></p>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Bagian 2: Alur Algoritma -->
+        <div class="card">
+            <h2>Alur Algoritma: Rekap Tagihan Listrik Pelanggan</h2>
+            <ol>
+                <li>Program menampilkan identitas Nama Lengkap dan NIM mahasiswa di layar.</li>
+                <li>Pengguna menginput jumlah pelanggan (<code>N</code>).</li>
+                <li>Menggunakan perulangan <code>for</code> dari 1 sampai <code>N</code>, pengguna menginput pemakaian listrik tiap pelanggan (dalam kWh).</li>
+                <li>Fungsi <code>hitungTagihan(int kwh)</code> menghitung biaya dengan tarif Rp1.350/kWh jika pemakaian &lt; 100 kWh, dan Rp1.500/kWh jika pemakaian &ge; 100 kWh.</li>
+                <li>Program menampilkan tagihan masing-masing pelanggan serta menjumlahkan seluruh tagihan ke dalam variabel total.</li>
+                <li>Setelah perulangan selesai, program menampilkan total seluruh tagihan listrik ke layar.</li>
+            </ol>
+        </div>
+
+        <!-- Bagian 3: Kode Program -->
+        <div class="card">
+            <h2>Kode Program (program.c)</h2>
+            <pre><code>#include <stdio.h \></stdio.h>
+
+
+int hitungTagihan(int kwh) {
+    if (kwh < 100) {
+        return kwh * 1350;
+    } else {
+        return kwh * 1500;
+    }
+}
+
+int main() {
+    int n, i, kwh, tagihan, totalTagihan = 0;
+
+    printf("========================================\n");
+    printf("Nama  : Imanuel Altrayanza Pattinasarany\n");
+    printf("NIM   : 71261271\n");
+    printf("Kasus : Rekap Tagihan Listrik Pelanggan\n");
+    printf("========================================\n\n");
+
+    printf("Masukkan jumlah pelanggan: ");
+    scanf("%d", &n);
+
+    for (i = 1; i <= n; i++) {
+        printf("\nMasukkan pemakaian listrik pelanggan ke-%d (kWh): ", i);
+        scanf("%d", &kwh);
+
+        tagihan = hitungTagihan(kwh);
+        totalTagihan += tagihan;
+
+        printf("Tagihan pelanggan ke-%d: Rp%d\n", i, tagihan);
+    }
+
+    printf("\n========================================\n");
+    printf("Total Seluruh Tagihan Listrik: Rp%d\n", totalTagihan);
+
+    return 0;
+}
+
+
+</code></pre>
+        </div>
+
+        <!-- Bagian 4: Hasil Eksekusi Program -->
+        <div class="card">
+            <h2>Hasil Eksekusi Program</h2>
+            <img src="D:\uas-tekkom-71261271\Screenshot 2026-12-17 162950.png"alt="Hasil Output Program C" class="output-img">
+        </div>
+
+        <!-- Bagian 5: Unduh Source Code -->
+        <div class="card">
+            <h2>Unduh Source Code</h2>
+            <p>Klik tautan berikut untuk membuka atau mengunduh kode program bahasa C:</p>
+            <a href="program.c" download class="btn-download">Download program.c</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
